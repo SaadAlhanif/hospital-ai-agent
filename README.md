@@ -1,6 +1,6 @@
 # Hospital Agentic AI
 
-An AI-powered hospital assistant that helps patients book appointments using GPT and Streamlit.
+An AI powered hospital assistant that helps patients book appointments using GPT and Streamlit.
 
 ## Features
 
